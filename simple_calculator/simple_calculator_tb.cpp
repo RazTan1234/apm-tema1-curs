@@ -20,6 +20,7 @@ int main() {
                         b = (int5) j;
                         code = (uint4) c;
                         hex_dec = (bool) k;
+                        // select_digit = (uint4) l << 1;
                         select_digit = (uint4) 1 << l;
 
                         simple_calculator(a, b, hex_dec, code, select_digit, 
