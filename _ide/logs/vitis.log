@@ -1,0 +1,12 @@
+00:29:51 INFO  : updated workspace path: /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic
+00:29:51 INFO  : Marking the target connection as default Local
+00:29:51 INFO  : Marking the target connection as default Linux Agent
+00:29:51 INFO  : Marking the target connection as default XRTServer
+00:29:51 INFO  : Marking the target connection as default LinuxEmulation
+00:29:51 INFO  : Marking the target connection as default QEMU
+00:29:51 INFO  : created .gitignore file for the project /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic
+00:30:06 INFO  : Terminating Vitis C++ Server
+00:30:06 INFO  : Vitis C++ Server terminated
+00:30:56 INFO  : updated workspace path: /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1
+00:30:56 INFO  : created .gitignore file for the project /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1
+01:14:24 INFO  : created .gitignore file for the project /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator

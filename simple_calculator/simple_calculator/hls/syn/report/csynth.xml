@@ -1,0 +1,530 @@
+<profile>
+    <ReportVersion>
+        <Version>2025.2</Version>
+    </ReportVersion>
+    <UserAssignments>
+        <unit>ns</unit>
+        <ProductFamily>artix7</ProductFamily>
+        <Part>xc7a100t-csg324-1</Part>
+        <TopModelName>simple_calculator</TopModelName>
+        <TargetClockPeriod>50.00</TargetClockPeriod>
+        <ClockUncertainty>13.50</ClockUncertainty>
+        <FlowTarget>vivado</FlowTarget>
+    </UserAssignments>
+    <PerformanceEstimates>
+        <PipelineType>no</PipelineType>
+        <SummaryOfTimingAnalysis>
+            <unit>ns</unit>
+            <EstimatedClockPeriod>25.353</EstimatedClockPeriod>
+        </SummaryOfTimingAnalysis>
+        <SummaryOfOverallLatency>
+            <unit>clock cycles</unit>
+            <Best-caseLatency>0</Best-caseLatency>
+            <Average-caseLatency>0</Average-caseLatency>
+            <Worst-caseLatency>0</Worst-caseLatency>
+            <Best-caseRealTimeLatency>0 ns</Best-caseRealTimeLatency>
+            <Average-caseRealTimeLatency>0 ns</Average-caseRealTimeLatency>
+            <Worst-caseRealTimeLatency>0 ns</Worst-caseRealTimeLatency>
+            <Interval-min>1</Interval-min>
+            <Interval-max>1</Interval-max>
+            <PerformancePragma>-</PerformancePragma>
+        </SummaryOfOverallLatency>
+        <SummaryOfViolations>
+            <IssueType>-</IssueType>
+            <ViolationType>-</ViolationType>
+            <SourceLocation>simple_calculator.cpp:3</SourceLocation>
+        </SummaryOfViolations>
+    </PerformanceEstimates>
+    <AreaEstimates>
+        <Resources>
+            <DSP>0</DSP>
+            <FF>0</FF>
+            <LUT>639</LUT>
+            <BRAM_18K>0</BRAM_18K>
+            <URAM>0</URAM>
+        </Resources>
+        <AvailableResources>
+            <BRAM_18K>270</BRAM_18K>
+            <DSP>240</DSP>
+            <FF>126800</FF>
+            <LUT>63400</LUT>
+            <URAM>0</URAM>
+        </AvailableResources>
+    </AreaEstimates>
+    <InterfaceSummary>
+        <RtlPorts>
+            <name>a</name>
+            <Object>a</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>5</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>b</name>
+            <Object>b</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>5</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>hex_dec</name>
+            <Object>hex_dec</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>data</Attribute>
+            <CType>bool</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>code</name>
+            <Object>code</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>4</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>select_digit</name>
+            <Object>select_digit</Object>
+            <Type>scalar</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>4</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>leds</name>
+            <Object>leds</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>16</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>segment_data</name>
+            <Object>segment_data</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>8</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>segment_en</name>
+            <Object>segment_en</Object>
+            <Type>pointer</Type>
+            <Scope/>
+            <IOProtocol>ap_none</IOProtocol>
+            <IOConfig/>
+            <Dir>out</Dir>
+            <Bits>4</Bits>
+            <Attribute>data</Attribute>
+            <CType>int</CType>
+        </RtlPorts>
+        <RtlPorts>
+            <name>ap_rst</name>
+            <Object>simple_calculator</Object>
+            <Type>return value</Type>
+            <Scope/>
+            <IOProtocol>ap_ctrl_none</IOProtocol>
+            <IOConfig/>
+            <Dir>in</Dir>
+            <Bits>1</Bits>
+            <Attribute>control</Attribute>
+        </RtlPorts>
+    </InterfaceSummary>
+    <RTLDesignHierarchy>
+        <TopModule MAX_DEPTH="3">
+            <ModuleName>simple_calculator</ModuleName>
+            <InstancesList>
+                <Instance>
+                    <InstName>ref_tmp6_i_div10_fu_275</InstName>
+                    <ModuleName>div10</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>275</ID>
+                    <BindInstances>mul_6ns_8ns_13_1_1_U1</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>ref_tmp13_i_div10_fu_280</InstName>
+                    <ModuleName>div10</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>280</ID>
+                    <BindInstances>mul_6ns_8ns_13_1_1_U1</BindInstances>
+                </Instance>
+                <Instance>
+                    <InstName>ref_tmp21_i_div10_fu_285</InstName>
+                    <ModuleName>div10</ModuleName>
+                    <IsCompInst>true</IsCompInst>
+                    <ID>285</ID>
+                    <BindInstances>mul_6ns_8ns_13_1_1_U1</BindInstances>
+                </Instance>
+            </InstancesList>
+            <BindInstances>result_fu_299_p2 result_9_fu_435_p14 result_2_fu_311_p2 result_3_fu_321_p2 result_4_fu_331_p2 result_5_fu_341_p2 result_9_fu_435_p4 result_7_fu_357_p2 icmp_ln5_fu_367_p2 icmp_ln5_1_fu_373_p2 icmp_ln5_2_fu_379_p2 icmp_ln5_3_fu_385_p2 icmp_ln5_4_fu_391_p2 icmp_ln5_5_fu_397_p2 icmp_ln5_6_fu_403_p2 icmp_ln5_7_fu_409_p2 sparsemux_19_8_6_1_1_U4 r_1_fu_487_p2 r_2_fu_493_p3 sub_ln23_fu_518_p2 mul_6ns_8ns_13_1_1_U5 sub_ln25_fu_586_p2 sub_ln27_fu_629_p2 icmp_ln28_fu_647_p2 select_ln28_fu_653_p3 sparsemux_33_32_8_1_1_U6 sparsemux_9_32_8_1_1_U7 sparsemux_9_4_4_1_1_U8 sparsemux_9_4_8_1_1_U9</BindInstances>
+        </TopModule>
+    </RTLDesignHierarchy>
+    <ModuleInformation>
+        <Module>
+            <Name>div10</Name>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>50.00</TargetClockPeriod>
+                    <ClockUncertainty>13.50</ClockUncertainty>
+                    <EstimatedClockPeriod>4.370</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>0</Best-caseLatency>
+                    <Average-caseLatency>0</Average-caseLatency>
+                    <Worst-caseLatency>0</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0 ns</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>0</PipelineInitiationInterval>
+                    <PipelineType>no</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>extract_digit.cpp:4</SourceLocation>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>240</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <FF>0</FF>
+                    <AVAIL_FF>126800</AVAIL_FF>
+                    <UTIL_FF>0</UTIL_FF>
+                    <LUT>42</LUT>
+                    <AVAIL_LUT>63400</AVAIL_LUT>
+                    <UTIL_LUT>~0</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>270</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mul_6ns_8ns_13_1_1_U1" SOURCE="extract_digit.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln5" VISIBLE="true"/>
+            </BindNodes>
+        </Module>
+        <Module>
+            <Name>simple_calculator</Name>
+            <PerformanceEstimates>
+                <SummaryOfTimingAnalysis>
+                    <TargetClockPeriod>50.00</TargetClockPeriod>
+                    <ClockUncertainty>13.50</ClockUncertainty>
+                    <EstimatedClockPeriod>25.353</EstimatedClockPeriod>
+                </SummaryOfTimingAnalysis>
+                <SummaryOfOverallLatency>
+                    <Best-caseLatency>0</Best-caseLatency>
+                    <Average-caseLatency>0</Average-caseLatency>
+                    <Worst-caseLatency>0</Worst-caseLatency>
+                    <Best-caseRealTimeLatency>0 ns</Best-caseRealTimeLatency>
+                    <Average-caseRealTimeLatency>0 ns</Average-caseRealTimeLatency>
+                    <Worst-caseRealTimeLatency>0 ns</Worst-caseRealTimeLatency>
+                    <PipelineInitiationInterval>1</PipelineInitiationInterval>
+                    <PipelineType>no</PipelineType>
+                    <PerformancePragma>-</PerformancePragma>
+                </SummaryOfOverallLatency>
+                <SummaryOfViolations>
+                    <IssueType>-</IssueType>
+                    <ViolationType>-</ViolationType>
+                    <SourceLocation>simple_calculator.cpp:3</SourceLocation>
+                </SummaryOfViolations>
+            </PerformanceEstimates>
+            <AreaEstimates>
+                <Resources>
+                    <DSP>0</DSP>
+                    <AVAIL_DSP>240</AVAIL_DSP>
+                    <UTIL_DSP>0</UTIL_DSP>
+                    <FF>0</FF>
+                    <AVAIL_FF>126800</AVAIL_FF>
+                    <UTIL_FF>0</UTIL_FF>
+                    <LUT>639</LUT>
+                    <AVAIL_LUT>63400</AVAIL_LUT>
+                    <UTIL_LUT>1</UTIL_LUT>
+                    <BRAM_18K>0</BRAM_18K>
+                    <AVAIL_BRAM>270</AVAIL_BRAM>
+                    <UTIL_BRAM>0</UTIL_BRAM>
+                    <URAM>0</URAM>
+                    <AVAIL_URAM>0</AVAIL_URAM>
+                    <UTIL_URAM>0</UTIL_URAM>
+                </Resources>
+            </AreaEstimates>
+            <BindNodes>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op add" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="add" PRAGMA="" RTLNAME="result_fu_299_p2" SOURCE="operation.cpp:39" STORAGESUBTYPE="" URAM="0" VARIABLE="result" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="result_9_fu_435_p14" SOURCE="operation.cpp:11" STORAGESUBTYPE="" URAM="0" VARIABLE="result_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op and" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="and" PRAGMA="" RTLNAME="result_2_fu_311_p2" SOURCE="operation.cpp:15" STORAGESUBTYPE="" URAM="0" VARIABLE="result_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op or" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="or" PRAGMA="" RTLNAME="result_3_fu_321_p2" SOURCE="operation.cpp:19" STORAGESUBTYPE="" URAM="0" VARIABLE="result_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="result_4_fu_331_p2" SOURCE="operation.cpp:23" STORAGESUBTYPE="" URAM="0" VARIABLE="result_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="result_5_fu_341_p2" SOURCE="operation.cpp:27" STORAGESUBTYPE="" URAM="0" VARIABLE="result_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="result_9_fu_435_p4" SOURCE="operation.cpp:31" STORAGESUBTYPE="" URAM="0" VARIABLE="result_6" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op xor" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="xor" PRAGMA="" RTLNAME="result_7_fu_357_p2" SOURCE="operation.cpp:35" STORAGESUBTYPE="" URAM="0" VARIABLE="result_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln5_fu_367_p2" SOURCE="operation.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln5_1_fu_373_p2" SOURCE="operation.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln5_1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln5_2_fu_379_p2" SOURCE="operation.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln5_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln5_3_fu_385_p2" SOURCE="operation.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln5_3" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln5_4_fu_391_p2" SOURCE="operation.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln5_4" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln5_5_fu_397_p2" SOURCE="operation.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln5_5" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln5_6_fu_403_p2" SOURCE="operation.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln5_6" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln5_7_fu_409_p2" SOURCE="operation.cpp:5" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln5_7" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="onehotencoding_realdef" LATENCY="0" LOOP="" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_19_8_6_1_1_U4" SOURCE="operation.cpp:4" STORAGESUBTYPE="" URAM="0" VARIABLE="result_9" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="r_1_fu_487_p2" SOURCE="extract_digit.cpp:15" STORAGESUBTYPE="" URAM="0" VARIABLE="r_1" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="r_2_fu_493_p3" SOURCE="extract_digit.cpp:13" STORAGESUBTYPE="" URAM="0" VARIABLE="r_2" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln23_fu_518_p2" SOURCE="extract_digit.cpp:23" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln23" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op mul" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="mul" PRAGMA="" RTLNAME="mul_6ns_8ns_13_1_1_U5" SOURCE="extract_digit.cpp:24" STORAGESUBTYPE="" URAM="0" VARIABLE="mul_ln24" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln25_fu_586_p2" SOURCE="extract_digit.cpp:25" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln25" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sub" DSP="0" ID="" IMPL="fabric" LATENCY="0" LOOP="" OPTYPE="sub" PRAGMA="" RTLNAME="sub_ln27_fu_629_p2" SOURCE="extract_digit.cpp:27" STORAGESUBTYPE="" URAM="0" VARIABLE="sub_ln27" VISIBLE="true"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op seteq" DSP="0" ID="" IMPL="auto" LATENCY="0" LOOP="" OPTYPE="seteq" PRAGMA="" RTLNAME="icmp_ln28_fu_647_p2" SOURCE="extract_digit.cpp:28" STORAGESUBTYPE="" URAM="0" VARIABLE="icmp_ln28" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op select" DSP="0" ID="" IMPL="auto_sel" LATENCY="0" LOOP="" OPTYPE="select" PRAGMA="" RTLNAME="select_ln28_fu_653_p3" SOURCE="extract_digit.cpp:28" STORAGESUBTYPE="" URAM="0" VARIABLE="select_ln28" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="compactencoding_realdef" LATENCY="0" LOOP="" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_33_32_8_1_1_U6" SOURCE="display_digits.cpp:6" STORAGESUBTYPE="" URAM="0" VARIABLE="agg_result_i" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="compactencoding_realdef" LATENCY="0" LOOP="" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_32_8_1_1_U7" SOURCE="display_digits.cpp:6" STORAGESUBTYPE="" URAM="0" VARIABLE="agg_result_i1" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="onehotencoding_realdef" LATENCY="0" LOOP="" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_4_4_1_1_U8" SOURCE="simple_calculator.cpp:3" STORAGESUBTYPE="" URAM="0" VARIABLE="storemerge21_0_0_01_i" VISIBLE="false"/>
+                <BindNode BINDTYPE="op" BRAM="0" BUNDLEDNAME="" DISPNAME="bind_op sparsemux" DSP="0" ID="" IMPL="onehotencoding_realdef" LATENCY="0" LOOP="" OPTYPE="sparsemux" PRAGMA="" RTLNAME="sparsemux_9_4_8_1_1_U9" SOURCE="display_digits.cpp:6" STORAGESUBTYPE="" URAM="0" VARIABLE="segment_data_local" VISIBLE="false"/>
+            </BindNodes>
+        </Module>
+    </ModuleInformation>
+    <FIFOInformation/>
+    <UserConfigCommands/>
+    <Args>
+        <Arg ArgName="a" index="0" direction="in" srcType="ap_int&lt;5&gt;" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="a" name="a" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="b" index="1" direction="in" srcType="ap_int&lt;5&gt;" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="b" name="b" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="hex_dec" index="2" direction="in" srcType="bool" srcSize="1">
+            <hwRefs>
+                <hwRef type="port" interface="hex_dec" name="hex_dec" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="code" index="3" direction="in" srcType="ap_uint&lt;4&gt;" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="code" name="code" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="select_digit" index="4" direction="in" srcType="ap_uint&lt;4&gt;" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="select_digit" name="select_digit" usage="data" direction="in"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="leds" index="5" direction="out" srcType="ap_uint&lt;16&gt;*" srcSize="16">
+            <hwRefs>
+                <hwRef type="port" interface="leds" name="leds" usage="data" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="segment_data" index="6" direction="out" srcType="ap_uint&lt;8&gt;*" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="segment_data" name="segment_data" usage="data" direction="out"/>
+            </hwRefs>
+        </Arg>
+        <Arg ArgName="segment_en" index="7" direction="out" srcType="ap_uint&lt;4&gt;*" srcSize="8">
+            <hwRefs>
+                <hwRef type="port" interface="segment_en" name="segment_en" usage="data" direction="out"/>
+            </hwRefs>
+        </Arg>
+    </Args>
+    <Interfaces>
+        <Interface InterfaceName="a" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="5">
+            <portMaps>
+                <portMap portMapName="a">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>a</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="a"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="b" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="5">
+            <portMaps>
+                <portMap portMapName="b">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>b</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="b"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="hex_dec" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="1">
+            <portMaps>
+                <portMap portMapName="hex_dec">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>hex_dec</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="hex_dec"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="code" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="4">
+            <portMaps>
+                <portMap portMapName="code">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>code</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="code"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="select_digit" type="data" busTypeName="data" protocol="ap_none" mode="slave" dataWidth="4">
+            <portMaps>
+                <portMap portMapName="select_digit">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>select_digit</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="select_digit"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="leds" type="data" busTypeName="data" protocol="ap_none" mode="master" dataWidth="16">
+            <portMaps>
+                <portMap portMapName="leds">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>leds</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="leds"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="segment_data" type="data" busTypeName="data" protocol="ap_none" mode="master" dataWidth="8">
+            <portMaps>
+                <portMap portMapName="segment_data">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>segment_data</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="segment_data"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="segment_en" type="data" busTypeName="data" protocol="ap_none" mode="master" dataWidth="4">
+            <portMaps>
+                <portMap portMapName="segment_en">DATA</portMap>
+            </portMaps>
+            <ports>
+                <port>segment_en</port>
+            </ports>
+            <constraints>
+                <constraint constraint_type="pragma interface" mode="ap_none" register_option="0" argName="segment_en"/>
+            </constraints>
+        </Interface>
+        <Interface InterfaceName="ap_rst" type="reset" busTypeName="reset" mode="slave">
+            <busParams>
+                <busParam busParamName="POLARITY">ACTIVE_HIGH</busParam>
+            </busParams>
+            <portMaps>
+                <portMap portMapName="ap_rst">RST</portMap>
+            </portMaps>
+            <ports>
+                <port>ap_rst</port>
+            </ports>
+        </Interface>
+    </Interfaces>
+    <ReportHWInterface>
+        <section name="HW Interfaces" level="0">
+            <item name="Other Ports">
+                <table>
+                    <keys size="4">Port, Mode, Direction, Bitwidth</keys>
+                    <column name="a">ap_none, in, 5</column>
+                    <column name="b">ap_none, in, 5</column>
+                    <column name="code">ap_none, in, 4</column>
+                    <column name="hex_dec">ap_none, in, 1</column>
+                    <column name="leds">ap_none, out, 16</column>
+                    <column name="segment_data">ap_none, out, 8</column>
+                    <column name="segment_en">ap_none, out, 4</column>
+                    <column name="select_digit">ap_none, in, 4</column>
+                </table>
+            </item>
+            <item name="TOP LEVEL CONTROL">
+                <table>
+                    <keys size="3">Interface, Type, Ports</keys>
+                    <column name="ap_rst">reset, ap_rst</column>
+                    <column name="ap_ctrl">ap_ctrl_none, </column>
+                </table>
+            </item>
+        </section>
+    </ReportHWInterface>
+    <ReportSWInterface>
+        <section name="SW I/O Information" level="0">
+            <item name="Top Function Arguments">
+                <table>
+                    <keys size="3">Argument, Direction, Datatype</keys>
+                    <column name="a">in, ap_int&lt;5&gt;</column>
+                    <column name="b">in, ap_int&lt;5&gt;</column>
+                    <column name="hex_dec">in, bool</column>
+                    <column name="code">in, ap_uint&lt;4&gt;</column>
+                    <column name="select_digit">in, ap_uint&lt;4&gt;</column>
+                    <column name="leds">out, ap_uint&lt;16&gt;*</column>
+                    <column name="segment_data">out, ap_uint&lt;8&gt;*</column>
+                    <column name="segment_en">out, ap_uint&lt;4&gt;*</column>
+                </table>
+            </item>
+            <item name="SW-to-HW Mapping">
+                <table>
+                    <keys size="3">Argument, HW Interface, HW Type</keys>
+                    <column name="a">a, port</column>
+                    <column name="b">b, port</column>
+                    <column name="hex_dec">hex_dec, port</column>
+                    <column name="code">code, port</column>
+                    <column name="select_digit">select_digit, port</column>
+                    <column name="leds">leds, port</column>
+                    <column name="segment_data">segment_data, port</column>
+                    <column name="segment_en">segment_en, port</column>
+                </table>
+            </item>
+        </section>
+    </ReportSWInterface>
+    <ResolutionUrl key="ZZZ">docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&amp;url=ug1448-hls-guidance&amp;resourceid=ZZZ.html</ResolutionUrl>
+    <PragmaReport>
+        <Pragma type="inline" location="extract_digit.cpp:4" status="valid" parentFunction="div10" variable="" isDirective="0" options="off"/>
+        <Pragma type="interface" location="simple_calculator.cpp:5" status="valid" parentFunction="simple_calculator" variable="return" isDirective="0" options="mode=ap_ctrl_none port=return"/>
+        <Pragma type="interface" location="simple_calculator.cpp:6" status="valid" parentFunction="simple_calculator" variable="segment_en" isDirective="0" options="mode=ap_none port=segment_en"/>
+        <Pragma type="interface" location="simple_calculator.cpp:7" status="valid" parentFunction="simple_calculator" variable="segment_data" isDirective="0" options="mode=ap_none port=segment_data"/>
+        <Pragma type="interface" location="simple_calculator.cpp:8" status="valid" parentFunction="simple_calculator" variable="leds" isDirective="0" options="mode=ap_none port=leds"/>
+        <Pragma type="interface" location="simple_calculator.cpp:9" status="valid" parentFunction="simple_calculator" variable="select_digit" isDirective="0" options="mode=ap_none port=select_digit"/>
+        <Pragma type="interface" location="simple_calculator.cpp:10" status="valid" parentFunction="simple_calculator" variable="code" isDirective="0" options="mode=ap_none port=code"/>
+        <Pragma type="interface" location="simple_calculator.cpp:11" status="valid" parentFunction="simple_calculator" variable="hex_dec" isDirective="0" options="mode=ap_none port=hex_dec"/>
+        <Pragma type="interface" location="simple_calculator.cpp:12" status="valid" parentFunction="simple_calculator" variable="b" isDirective="0" options="mode=ap_none port=b"/>
+        <Pragma type="interface" location="simple_calculator.cpp:13" status="valid" parentFunction="simple_calculator" variable="a" isDirective="0" options="mode=ap_none port=a"/>
+    </PragmaReport>
+</profile>

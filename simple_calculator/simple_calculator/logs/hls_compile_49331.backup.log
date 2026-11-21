@@ -1,0 +1,130 @@
+  **** HLS Build v2025.2 6295257
+INFO: [HLS 200-2005] Using work_dir /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator 
+INFO: [HLS 200-2176] Writing Vitis IDE component file /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=simple_calculator.h' from hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=operation.cpp' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/operation.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=extract_digit.cpp' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/extract_digit.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=display_digits.cpp' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/display_digits.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=simple_calculator.cpp' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=simple_calculator_tb.h' from hls_config.cfg(14)
+INFO: [HLS 200-10] Adding test bench file '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator_tb.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=simple_calculator_tb.cpp' from hls_config.cfg(15)
+INFO: [HLS 200-10] Adding test bench file '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator_tb.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=simple_calculator_sw.cpp' from hls_config.cfg(16)
+INFO: [HLS 200-10] Adding test bench file '/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator_sw.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=simple_calculator' from hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.amd.com/access/sources/dita/topic?Doc_Version=2025.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xc7a100tcsg324-1' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7a100t-csg324-1'
+INFO: [HLS 200-1465] Applying config ini 'clock=50' from hls_config.cfg(13)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 50ns.
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 4.11 seconds. CPU system time: 0.64 seconds. Elapsed time: 4.6 seconds; current allocated memory: 254.738 MB.
+INFO: [HLS 200-2191] C-Synthesis will use clang-16 as the compiler
+INFO: [HLS 200-10] Analyzing design file 'simple_calculator.cpp' ... 
+INFO: [HLS 200-10] Analyzing design file 'display_digits.cpp' ... 
+INFO: [HLS 200-10] Analyzing design file 'extract_digit.cpp' ... 
+INFO: [HLS 200-10] Analyzing design file 'operation.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 14.75 seconds. CPU system time: 1.72 seconds. Elapsed time: 16.51 seconds; current allocated memory: 256.363 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 4,986 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 456 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 437 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 430 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 392 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 404 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 285 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-178] Inlining function 'operations(ap_int<5>, ap_int<5>, ap_uint<4>)' into 'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)' (simple_calculator.cpp:4:0)
+INFO: [HLS 214-178] Inlining function 'extract_digit(bool, ap_int<10>, short&, short&, short&, short&)' into 'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)' (simple_calculator.cpp:4:0)
+INFO: [HLS 214-178] Inlining function 'display_digits(short, short, short, short, short, ap_uint<8>*, ap_uint<4>*)' into 'simple_calculator(ap_int<5>, ap_int<5>, bool, ap_uint<4>, ap_uint<4>, ap_uint<16>*, ap_uint<8>*, ap_uint<4>*)' (simple_calculator.cpp:4:0)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 2.33 seconds. CPU system time: 0.37 seconds. Elapsed time: 7.27 seconds; current allocated memory: 258.133 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0 seconds; current allocated memory: 258.133 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0.01 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.01 seconds; current allocated memory: 258.281 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0.01 seconds. CPU system time: 0 seconds. Elapsed time: 0.01 seconds; current allocated memory: 258.605 MB.
+INFO: [XFORM 203-602] Inlining function 'seven_seg_digit_code' into 'simple_calculator' (display_digits.cpp:38->simple_calculator.cpp:13) automatically.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (simple_calculator.cpp:3:16) to (extract_digit.cpp:22:9) in function 'simple_calculator'... converting 11 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 279.887 MB.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0.04 seconds. CPU system time: 0 seconds. Elapsed time: 0.04 seconds; current allocated memory: 280.840 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'simple_calculator' ...
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'div10' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.02 seconds; current allocated memory: 280.840 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.01 seconds; current allocated memory: 280.840 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'simple_calculator' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0.03 seconds. CPU system time: 0.01 seconds. Elapsed time: 0.04 seconds; current allocated memory: 280.840 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 280.840 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'div10' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'mul_6ns_8ns_13_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'div10'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.02 seconds. CPU system time: 0 seconds. Elapsed time: 0.02 seconds; current allocated memory: 280.840 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'simple_calculator' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'simple_calculator/a' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'simple_calculator/b' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'simple_calculator/hex_dec' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'simple_calculator/code' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'simple_calculator/select_digit' to 'ap_none'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'simple_calculator/leds' to 'ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'simple_calculator/segment_data' to 'ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'simple_calculator/segment_en' to 'ap_vld'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'simple_calculator' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Generating core module 'mul_6ns_8ns_13_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_19_8_6_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_33_32_8_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_32_8_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_4_4_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_4_8_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'simple_calculator'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0.03 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 281.070 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0.12 seconds. CPU system time: 0.02 seconds. Elapsed time: 0.13 seconds; current allocated memory: 285.734 MB.
+INFO: [HLS 200-2225] Wrote inferred directives to file /home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator/hls/syn/inferred_directives.ini
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 0.2 seconds. CPU system time: 0.03 seconds. Elapsed time: 0.24 seconds; current allocated memory: 287.789 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for simple_calculator.
+INFO: [VLOG 209-307] Generating Verilog RTL for simple_calculator.
+INFO: [HLS 200-789] **** Estimated Fmax: 39.44 MHz
+INFO: [HLS 200-112] Total CPU user time: 21.74 seconds. Total CPU system time: 2.82 seconds. Total elapsed time: 29.01 seconds; peak allocated memory: 287.789 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 32s

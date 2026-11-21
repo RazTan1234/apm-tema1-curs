@@ -1,0 +1,78 @@
+[
+  {
+    "directory": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator",
+    "arguments": [
+      "/home/cristi/Programs/Vivado/2025.2/Vitis/lnx64/tools/vcxx/libexec/clang++",
+      "--gcc-toolchain=/home/cristi/Programs/Vivado/2025.2/Vitis/tps/lnx64/gcc-8.3.0",
+      "-fhls",
+      "-hls-syn-headers-dir=/home/cristi/Programs/Vivado/2025.2/Vitis/common/technology/autopilot",
+      "-fhlstoplevel=simple_calculator",
+      "-c",
+      "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/operation.cpp"
+    ],
+    "file": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/operation.cpp"
+  },
+  {
+    "directory": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator",
+    "arguments": [
+      "/home/cristi/Programs/Vivado/2025.2/Vitis/lnx64/tools/vcxx/libexec/clang++",
+      "--gcc-toolchain=/home/cristi/Programs/Vivado/2025.2/Vitis/tps/lnx64/gcc-8.3.0",
+      "-fhls",
+      "-hls-syn-headers-dir=/home/cristi/Programs/Vivado/2025.2/Vitis/common/technology/autopilot",
+      "-fhlstoplevel=simple_calculator",
+      "-c",
+      "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator.cpp"
+    ],
+    "file": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator.cpp"
+  },
+  {
+    "directory": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator",
+    "arguments": [
+      "/home/cristi/Programs/Vivado/2025.2/Vitis/lnx64/tools/vcxx/libexec/clang++",
+      "--gcc-toolchain=/home/cristi/Programs/Vivado/2025.2/Vitis/tps/lnx64/gcc-8.3.0",
+      "-fhls",
+      "-hls-syn-headers-dir=/home/cristi/Programs/Vivado/2025.2/Vitis/common/technology/autopilot",
+      "-fhlstoplevel=simple_calculator",
+      "-c",
+      "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/extract_digit.cpp"
+    ],
+    "file": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/extract_digit.cpp"
+  },
+  {
+    "directory": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator",
+    "arguments": [
+      "/home/cristi/Programs/Vivado/2025.2/Vitis/lnx64/tools/vcxx/libexec/clang++",
+      "--gcc-toolchain=/home/cristi/Programs/Vivado/2025.2/Vitis/tps/lnx64/gcc-8.3.0",
+      "-fhls",
+      "-hls-syn-headers-dir=/home/cristi/Programs/Vivado/2025.2/Vitis/common/technology/autopilot",
+      "-fhlstoplevel=simple_calculator",
+      "-c",
+      "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/display_digits.cpp"
+    ],
+    "file": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/display_digits.cpp"
+  },
+  {
+    "directory": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator",
+    "arguments": [
+      "/home/cristi/Programs/Vivado/2025.2/Vitis/lnx64/tools/vcxx/libexec/clang++",
+      "--gcc-toolchain=/home/cristi/Programs/Vivado/2025.2/Vitis/tps/lnx64/gcc-8.3.0",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=/home/cristi/Programs/Vivado/2025.2/Vitis/include",
+      "-c",
+      "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator_sw.cpp"
+    ],
+    "file": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator_sw.cpp"
+  },
+  {
+    "directory": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator",
+    "arguments": [
+      "/home/cristi/Programs/Vivado/2025.2/Vitis/lnx64/tools/vcxx/libexec/clang++",
+      "--gcc-toolchain=/home/cristi/Programs/Vivado/2025.2/Vitis/tps/lnx64/gcc-8.3.0",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=/home/cristi/Programs/Vivado/2025.2/Vitis/include",
+      "-c",
+      "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator_tb.cpp"
+    ],
+    "file": "/home/cristi/Documents/Politehnica/An_3/SEM_1/APM/curs_practic_lucrare_1/simple_calculator/simple_calculator_tb.cpp"
+  }
+]

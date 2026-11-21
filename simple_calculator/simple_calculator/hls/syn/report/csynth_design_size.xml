@@ -1,0 +1,56 @@
+<design_size title="Design Size Report">
+    <item name="Total Instructions per Compilation Phase">
+        <table>
+            <keys size="4">Phase, Step, Instructions, Description</keys>
+            <column name="Compile/Link">, 5019, After all functions are compiled and linked into a single design</column>
+            <column name="">, , </column>
+            <column name="Unroll/Inline">, , After user unroll and inline pragmas are applied</column>
+            <column name="">(1) unroll,   464, user unroll pragmas are applied</column>
+            <column name="">(2) simplification,   445, simplification of applied user unroll pragmas</column>
+            <column name="">(3) inline,   438, user inline pragmas are applied</column>
+            <column name="">(4) simplification,   400, simplification of applied user inline pragmas</column>
+            <column name="">, , </column>
+            <column name="Array/Struct">, , After user array partition and struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(1) array partition,   400, user array partition pragmas are applied</column>
+            <column name="">(2) simplification,   400, simplification of applied user array partition &amp; struct aggregate/disaggregate pragmas</column>
+            <column name="">(3) aggregate/disaggregate,   400, user struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(4) array reshape,   400, apply array reshape pragmas</column>
+            <column name="">(5) access patterns,   400, array access pattern optmizations</column>
+            <column name="">, , </column>
+            <column name="Performance">, , After transformations are applied to meet performance pragma targets</column>
+            <column name="">(1) loop simplification,   400, loop and instruction simplification</column>
+            <column name="">(2) parallelization,   400, loops are unrolled or pipelined to meet performance targets</column>
+            <column name="">(3) array partition,   400, arrays are partitioned to meet performance targets</column>
+            <column name="">(4) simplification,   400, simplification of design after performance transformations</column>
+            <column name="">, , </column>
+            <column name="HW Transforms">, , After hardware transfomations</column>
+            <column name="">(1) lowering,   404, initial conversion to HW specific instructions</column>
+            <column name="">(2) optimizations,   286, high level synthesis optimizations</column>
+        </table>
+    </item>
+    <item name="Instructions per Function for each Compilation Phase">
+        <hiertable>
+            <header size="7" col0="Function" col1="Location" col2="Compile/Link" col3="Unroll/Inline" col4="Array/Struct" col5="Performance" col6="HW Transforms"/>
+            <rows>
+                <row id="0" col0="simple_calculator" col1="simple_calculator.cpp:3" col2="5019" col3="400" col4="400" col5="400" col6="286">
+                    <row id="3" col0="operations" col1="operation.cpp:3" col2="1129" col3="" col4="" col5="" col6=""/>
+                    <row id="4" col0="extract_digit" col1="extract_digit.cpp:8" col2="1502" col3="" col4="" col5="" col6="">
+                        <row id="1" col0="div10" col1="extract_digit.cpp:3" col2="276" col2_disp=" 276 (3 calls)" col3="" col4="" col5="" col6=""/>
+                    </row>
+                    <row id="2" col0="display_digits" col1="display_digits.cpp:28" col2="1683" col3="" col4="" col5="" col6="">
+                        <row id="5" col0="seven_seg_digit_code" col1="display_digits.cpp:3" col2="1383" col2_disp="1,383 (3 calls)" col3="" col4="" col5="" col6=""/>
+                    </row>
+                    <row id="1" col0="div10" col1="extract_digit.cpp:3" col2="" col3="15" col3_disp=" 15 (3 calls)" col4="15" col4_disp=" 15 (3 calls)" col5="15" col5_disp=" 15 (3 calls)" col6="18" col6_disp=" 18 (3 calls)"/>
+                    <row id="5" col0="seven_seg_digit_code" col1="display_digits.cpp:3" col2="" col3="213" col3_disp="213 (3 calls)" col4="213" col4_disp="213 (3 calls)" col5="213" col5_disp="213 (3 calls)" col6="111" col6_disp="111 (3 calls)"/>
+                </row>
+            </rows>
+            <notes/>
+        </hiertable>
+    </item>
+    <item name="Design Size Message Settings">
+        <table>
+            <keys size="3">Message Setting, Value, Description</keys>
+            <column name="config_compile -design_size_maximum_warning">100000, Show a warning when total design instructions exceeds this value</column>
+        </table>
+    </item>
+</design_size>
