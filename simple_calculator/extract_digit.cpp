@@ -11,6 +11,7 @@ void extract_digit(bool hex_dec, int10 result,
     uint10 r = result;
 
     if (result < 0) {
+        // sign = 1
         sign = 1;
         r = -result;
     } else {
