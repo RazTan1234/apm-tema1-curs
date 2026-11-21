@@ -5,7 +5,7 @@ void simple_calculator_sw(int5 a, int5 b, bool hex_dec, uint4 code, uint4 select
 uint16 *leds, uint8 *segment_data, uint4 *segment_en) {
     *leds = (code, hex_dec, (ap_uint<1>)0b0, b, a);
     int10 result;
-
+   // if else if else if else ad infinitum
     switch(code) {
         case 0:
             result = a + b;
