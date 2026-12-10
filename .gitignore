@@ -1,0 +1,12 @@
+# iesirile Vitis HLS (se regenereaza din surse)
+simple_calculator/simple_calculator/
+calculator_hls/
+vitis_hls.log
+
+# proiectul Vivado generat de create_project.tcl
+vivado_project/
+.Xil/
+vivado*.jou
+vivado*.log
+webtalk*
+xsim.dir/

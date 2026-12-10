@@ -1,3 +1,6 @@
+#ifndef SIMPLE_CALCULATOR_H
+#define SIMPLE_CALCULATOR_H
+
 #include <ap_int.h>
 
 typedef ap_int<5> int5;
@@ -37,4 +40,5 @@ void extract_digit(bool hex_dec, int10 result,
 
 void display_digits(short int d0, short int d1, short int d2, short int d3, short int select_digit,
                     uint8 *segment_data, uint4 *segment_en);
-                    
+
+#endif
