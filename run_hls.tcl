@@ -12,7 +12,11 @@
 
 set src [file join [file dirname [file normalize [info script]]] simple_calculator]
 
-open_project -reset calculator_hls
+if {[catch {open_project -reset calculator_hls} err]} {
+    error "open_project -reset a esuat: $err\
+\nAcest script se ruleaza cu Vitis HLS (vitis_hls -f run_hls.tcl), NU in Vivado.\
+\nIn Vivado ruleaza create_project.tcl (RTL-ul HLS este deja inclus in hls_rtl/)."
+}
 set_top simple_calculator
 
 add_files [file join $src simple_calculator.h]
